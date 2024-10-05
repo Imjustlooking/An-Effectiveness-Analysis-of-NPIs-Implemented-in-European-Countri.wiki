@@ -7,7 +7,7 @@ Python version 3.x is required (preferably Python 3.8 or 3.9 for better compatib
 * 	statsmodels: For performing statistical models like OLS regression. You can install it using pip install statsmodels.
 *  	matplotlib: For plotting graphs. You can install it using pip install matplotlib.
 # File Path:
-•  The variable file_path is set to '../Portugal/Portugal_plot.csv', which means you need a file named Portugal_plot.csv located in the Portugal folder one level above the current script directory. Make sure that the path is correct and the CSV file exists.
+The variable file_path is set to '../Portugal/Portugal_plot.csv', which means you need a file named Portugal_plot.csv located in the Portugal folder one level above the current script directory. Make sure that the path is correct and the CSV file exists.
 # The CSV file should contain the following columns:
 *       Date: Contains date data in the format %Y/%m/%d (e.g., 2021/01/01).
 * 	Actual: Contains actual daily confirmed cases.
