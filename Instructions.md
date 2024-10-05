@@ -12,9 +12,6 @@ Python version 3.x is required (preferably Python 3.8 or 3.9 for better compatib
 *       Date: Contains date data in the format %Y/%m/%d (e.g., 2021/01/01).
 * 	Actual: Contains actual daily confirmed cases.
 * 	Prediction: Contains predicted daily confirmed cases (might have missing values).
-# Running Environment:
-* You can use an Integrated Development Environment (IDE) such as PyCharm (as you mentioned you are using PyCharm), Jupyter Notebook, VS Code, or a command-line terminal to run this code.
-* Ensure your Python environment is properly set up and all required libraries are installed.
 # Considerations:
 * Date Format: Ensure the Date column in the CSV file matches the date format specified in the code (%Y/%m/%d).
 * 	Plot Display: In some environments (like non-Jupyter ones), you may need to call plt.show() to display the plot properly.
